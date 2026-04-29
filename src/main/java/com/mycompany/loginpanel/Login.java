@@ -31,6 +31,7 @@ public class Login extends javax.swing.JPanel {
     // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
     private void initComponents() {
 
+        buttonGroup1 = new javax.swing.ButtonGroup();
         jLabel1 = new javax.swing.JLabel();
         jLabel2 = new javax.swing.JLabel();
         jLabel3 = new javax.swing.JLabel();
@@ -63,6 +64,7 @@ public class Login extends javax.swing.JPanel {
             }
         });
 
+        buttonGroup1.add(jRadioButton1);
         jRadioButton1.setFont(new java.awt.Font("Arial", 1, 14)); // NOI18N
         jRadioButton1.setText("USER");
         jRadioButton1.addActionListener(new java.awt.event.ActionListener() {
@@ -71,6 +73,7 @@ public class Login extends javax.swing.JPanel {
             }
         });
 
+        buttonGroup1.add(jRadioButton2);
         jRadioButton2.setFont(new java.awt.Font("Arial", 1, 14)); // NOI18N
         jRadioButton2.setText("STUDENT");
         jRadioButton2.addActionListener(new java.awt.event.ActionListener() {
@@ -79,6 +82,7 @@ public class Login extends javax.swing.JPanel {
             }
         });
 
+        buttonGroup1.add(jRadioButton3);
         jRadioButton3.setFont(new java.awt.Font("Arial", 1, 14)); // NOI18N
         jRadioButton3.setText("ADMIN");
         jRadioButton3.addActionListener(new java.awt.event.ActionListener() {
@@ -199,6 +203,7 @@ public class Login extends javax.swing.JPanel {
 
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
+    private javax.swing.ButtonGroup buttonGroup1;
     private javax.swing.JButton jButton1;
     private javax.swing.JLabel jLabel1;
     private javax.swing.JLabel jLabel2;
